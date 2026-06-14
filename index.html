@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="An interactive field guide to beef cuts, nutrition, and cooking methods." />
+    <title>Beef Cuts — Know Your Cut</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Beef Cuts home">
+        <span class="brand-mark">BC</span>
+        <span>Beef Cuts</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="./#map">The map</a>
+        <a href="./#all-cuts">All cuts</a>
+        <a href="./#guide">Cooking guide</a>
+      </nav>
+      <button class="menu-button" aria-label="Open menu">Menu</button>
+    </header>
+    <main id="app"></main>
+    <footer>
+      <a class="brand footer-brand" href="./"><span class="brand-mark">BC</span><span>Beef Cuts</span></a>
+      <p>A considered guide to choosing, cooking, and enjoying beef.</p>
+      <p class="footer-note">Nutrition values are approximate per 3 oz cooked serving. Always use a food thermometer.</p>
+    </footer>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

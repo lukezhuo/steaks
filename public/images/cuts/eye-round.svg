@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650">
+  <rect width="1000" height="650" fill="#eee5d8"/>
+  <g filter="url(#s)" transform="translate(0 20)"><defs><linearGradient id="meat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9e2929"/><stop offset=".55" stop-color="#c3473c"/><stop offset="1" stop-color="#731b22"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="14" stdDeviation="10" flood-opacity=".22"/></filter></defs><path d="M130 260Q230 115 770 155q130 15 130 130 0 105-140 125l-500 15q-160-20-130-165Z" fill="url(#meat)" stroke="#e0b892" stroke-width="20"/><ellipse cx="775" cy="285" rx="105" ry="125" fill="#ae3330" stroke="#efd3b2" stroke-width="20"/></g>
+  <text x="48" y="570" font-family="Georgia,serif" font-size="43" fill="#211d19">Eye of Round</text>
+  <text x="50" y="607" font-family="Arial,sans-serif" font-size="17" letter-spacing="2" fill="#8f2728">CYLINDRICAL ROAST</text>
+</svg>
